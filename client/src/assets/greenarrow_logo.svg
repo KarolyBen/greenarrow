@@ -1,0 +1,6 @@
+<svg width="300" height="80" xmlns="http://www.w3.org/2000/svg">
+  <!-- GreenArrow text with Green in green and Arrow in dark gray -->
+  <text x="20" y="50" font-family="Arial, sans-serif" font-size="42" font-weight="bold">
+    <tspan fill="#3ecf8e">Green</tspan><tspan fill="#2d2f33">Arrow</tspan>
+  </text>
+</svg>
